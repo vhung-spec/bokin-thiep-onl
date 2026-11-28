@@ -111,26 +111,25 @@
       },
       {
         "so": 6,
-        "ten": "Trao quà và chúc phúc cho cô dâu, chú rể",
+        "ten": "Chụp ảnh lưu niệm",
         "thoiLuongPhut": 10,
-        "phuTrach": "Chú Thấu mời · Ông bà, cha mẹ, cô bác, anh chị em",
+        "phuTrach": "Chú Thấu mời · Hai bên gia đình · Thợ ảnh",
         "tomTat": [
-          "Ông bà, cha mẹ, cô bác và anh chị em có quà mừng trực tiếp trao quà cho hai cháu.",
-          "Gửi lời chúc phúc và chụp ảnh lưu niệm cùng cô dâu, chú rể."
+          "Cô dâu, chú rể chụp ảnh cùng ông bà, cha mẹ, cô bác và anh chị em hai bên.",
+          "Chụp ảnh chung hai họ trước khi ra xe."
         ],
         "nhanLoi": "Lời dẫn của chú Thấu",
         "loiDan": [
           "Kính thưa các cụ, các ông, các bà cùng toàn thể gia đình hai bên!",
-          "Trong niềm vui chung của ngày hôm nay, ông bà, cha mẹ, cô dì chú bác và anh chị em đều có những món quà, những lời chúc muốn gửi tới hai cháu Văn Hùng và Tuyết Anh.",
-          "Xin trân trọng kính mời ông bà, cha mẹ, cô bác và anh chị em có quà mừng lần lượt trao quà, gửi lời chúc phúc và chụp ảnh lưu niệm cùng hai cháu.",
-          "(Sau phần trao quà)",
-          "Thay mặt hai cháu, xin chân thành cảm ơn những món quà và những lời chúc phúc thật ý nghĩa mà gia đình đã dành cho các cháu. Đây sẽ là hành trang quý giá để hai cháu bắt đầu cuộc sống gia đình."
+          "Để lưu giữ những khoảnh khắc đáng nhớ của buổi sáng hôm nay, xin trân trọng kính mời ông bà, cha mẹ, cô dì chú bác và anh chị em hai bên gia đình cùng chụp ảnh lưu niệm với cô dâu Tuyết Anh và chú rể Văn Hùng.",
+          "Xin mời lần lượt ông bà, bố mẹ hai bên, sau đó đến cô bác và anh chị em.",
+          "(Sau khi chụp từng nhóm)",
+          "Và cuối cùng, xin mời toàn thể gia đình hai họ cùng chụp chung một tấm ảnh kỷ niệm."
         ],
         "huongDan": [
-          "Mời theo thứ tự: ông bà, bố mẹ, cô bác, anh chị em.",
-          "Cô dâu, chú rể đứng cạnh nhau, nhận quà bằng hai tay và cảm ơn.",
-          "Bố trí một người nhận và giữ quà cho hai cháu.",
-          "Thợ ảnh chụp từng nhóm trao quà.",
+          "Chụp theo thứ tự: ông bà → bố mẹ hai bên → cô bác → anh chị em → ảnh chung hai họ.",
+          "Thợ ảnh chọn sẵn vị trí đủ sáng, phông đẹp.",
+          "Có người hỗ trợ gọi từng nhóm cho nhanh gọn.",
           "Nếu đông người, chú Thấu nhắc gọn để kịp giờ xuất phát."
         ]
       },
@@ -460,7 +459,7 @@
     "Bố trí người điều phối phía sau sân khấu.",
     "Kiểm tra vị trí ngồi của bố mẹ hai bên.",
     "Chuẩn bị hoa cưới để chú rể trao cô dâu tại nhà gái.",
-    "Bố trí người nhận và giữ quà mừng (tại nhà gái và trên sân khấu nhà trai).",
+    "Bố trí người nhận và giữ quà mừng trên sân khấu nhà trai.",
     "Chuẩn bị nhẫn cưới, khay nhẫn và người giữ nhẫn."
   ]
 }
