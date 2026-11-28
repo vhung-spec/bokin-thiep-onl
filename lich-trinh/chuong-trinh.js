@@ -94,10 +94,15 @@
   }
   // Tổng thời lượng tự cộng từ thoiLuongPhut của các bước; ghiChuThoiLuong là lời nhắc kèm theo
   function sumMin(p) { return (p.buoc || []).reduce(function (a, b) { return a + (Number(b.thoiLuongPhut) || 0); }, 0); }
+  // 90 → "1 giờ 30 phút", 30 → "30 phút"
+  function minText(n) {
+    var h = Math.floor(n / 60), m = n % 60;
+    return h ? h + ' giờ' + (m ? ' ' + m + ' phút' : '') : n + ' phút';
+  }
   function totalText(p) {
     if (str(p.tongThoiLuong)) return str(p.tongThoiLuong);
     var n = sumMin(p);
-    return n ? 'khoảng ' + n + ' phút' + (str(p.ghiChuThoiLuong) ? ' (' + str(p.ghiChuThoiLuong) + ')' : '') : '';
+    return n ? 'khoảng ' + minText(n) + (str(p.ghiChuThoiLuong) ? ' (' + str(p.ghiChuThoiLuong) + ')' : '') : '';
   }
 
   /* ---------- Vẽ một chương trình (bố cục theo mẫu: thẻ giới thiệu, thanh công cụ, thẻ từng bước) ---------- */
@@ -158,7 +163,7 @@
         steps.map(function (st) {
           return '<tr' + (st.noiBat ? ' class="hl"' : '') + '><td class="num">' + two(st.so) + '</td><td><a href="#ct-trai-' + st.so + '" data-jump>' + esc(st.ten) + '</a></td><td class="num">' + esc(st.thoiLuongPhut || '') + '</td></tr>';
         }).join('') +
-        '</tbody><tfoot><tr><td></td><td>Tổng</td><td class="num">' + esc(sumMin(p) + ' phút') + '</td></tr></tfoot></table></details>';
+        '</tbody><tfoot><tr><td></td><td>Tổng</td><td class="num">' + esc(minText(sumMin(p))) + '</td></tr></tfoot></table></details>';
     }
     html += '<ol class="ct-steps">' + steps.map(function (st) { return renderStep(st, part); }).join('') + '</ol>';
     if (part === 'trai') html += renderChecklist();
