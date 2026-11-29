@@ -180,6 +180,29 @@
     "buoc": [
       {
         "so": 1,
+        "ten": "Hát chào mừng đoàn nhà gái",
+        "thoiLuongPhut": 5,
+        "phuTrach": "MC giới thiệu · Người hát",
+        "tomTat": [
+          "Mở đầu chương trình bằng tiết mục hát chào mừng gia đình, họ hàng nhà gái và quan khách."
+        ],
+        "nhanLoi": "Lời dẫn của MC",
+        "loiDan": [
+          "Kính thưa các cụ, các ông, các bà cùng toàn thể quý vị quan khách!",
+          "Đoàn nhà gái đã về tới. Để chào mừng gia đình, họ hàng nhà gái cùng toàn thể quý vị, mở đầu chương trình, xin được gửi tới quý vị một tiết mục văn nghệ chào mừng.",
+          "Xin quý vị cùng thưởng thức!",
+          "(Sau tiết mục)",
+          "Xin cảm ơn tiết mục thật ý nghĩa. Xin quý vị dành một tràng pháo tay chào mừng đoàn nhà gái!"
+        ],
+        "huongDan": [
+          "Chốt trước bài hát, người hát và nhạc nền.",
+          "Kiểm tra micro cho người hát trước khi đoàn nhà gái vào chỗ.",
+          "Bắt đầu khi đoàn nhà gái đã ổn định chỗ ngồi."
+        ],
+        "amNhac": "Bài hát chào mừng (gia đình chọn)."
+      },
+      {
+        "so": 2,
         "ten": "MC khai mạc lễ cưới",
         "thoiLuongPhut": 2,
         "phuTrach": "MC",
@@ -198,7 +221,7 @@
         ]
       },
       {
-        "so": 2,
+        "so": 3,
         "ten": "Chú rể xuất hiện",
         "thoiLuongPhut": 1,
         "phuTrach": "MC · Chú rể",
@@ -213,7 +236,7 @@
         ]
       },
       {
-        "so": 3,
+        "so": 4,
         "ten": "Bố dẫn cô dâu tiến vào lễ đường",
         "thoiLuongPhut": 2,
         "phuTrach": "MC · Bố cô dâu · Cô dâu",
@@ -240,7 +263,7 @@
         "noiBat": true
       },
       {
-        "so": 4,
+        "so": 5,
         "ten": "Bố cô dâu trao tay cô dâu cho chú rể",
         "thoiLuongPhut": 2,
         "phuTrach": "MC · Bố cô dâu · Chú rể",
@@ -265,7 +288,7 @@
         ]
       },
       {
-        "so": 5,
+        "so": 6,
         "ten": "Mời bố mẹ hai bên lên sân khấu",
         "thoiLuongPhut": 2,
         "phuTrach": "MC · Bố mẹ hai bên",
@@ -281,7 +304,7 @@
         ]
       },
       {
-        "so": 6,
+        "so": 7,
         "ten": "Đại diện hai bên gia đình phát biểu",
         "thoiLuongPhut": 4,
         "phuTrach": "MC · Đại diện nhà trai · Đại diện nhà gái",
@@ -298,7 +321,7 @@
         ]
       },
       {
-        "so": 7,
+        "so": 8,
         "ten": "Nghi thức trao nhẫn cưới",
         "thoiLuongPhut": 3,
         "phuTrach": "MC · Cô dâu, chú rể · Người giữ nhẫn",
@@ -326,7 +349,7 @@
         "amNhac": "Piano lãng mạn, nhẹ nhàng."
       },
       {
-        "so": 8,
+        "so": 9,
         "ten": "Nghi thức tưới cây hạnh phúc",
         "thoiLuongPhut": 2,
         "phuTrach": "MC · Cô dâu, chú rể",
@@ -353,7 +376,7 @@
         "amNhac": "Piano acoustic nhẹ nhàng, ấm áp."
       },
       {
-        "so": 9,
+        "so": 10,
         "ten": "Nghi thức cắt bánh cưới",
         "thoiLuongPhut": 2,
         "phuTrach": "MC · Cô dâu, chú rể",
@@ -377,9 +400,9 @@
         "amNhac": "Lãng mạn, vui tươi."
       },
       {
-        "so": 10,
+        "so": 11,
         "ten": "Trao quà và chúc phúc cho cô dâu, chú rể",
-        "thoiLuongPhut": 6,
+        "thoiLuongPhut": 15,
         "phuTrach": "MC · Gia đình, người thân hai bên",
         "tomTat": [
           "MC mời ông bà, cha mẹ và người thân có quà mừng lên trao quà cho cô dâu, chú rể.",
@@ -396,13 +419,13 @@
         ],
         "huongDan": [
           "Bố trí một người nhận và giữ quà phía sau sân khấu.",
-          "Mời lên theo từng nhóm để không mất thời gian.",
-          "MC nhắc gọn nếu đông người, giữ nhịp chương trình.",
+          "Mời lên theo từng nhóm: ông bà, bố mẹ, cô dì chú bác, anh chị em, bạn bè.",
+          "Dành đủ thời gian cho mỗi nhóm trao quà, chúc phúc và chụp ảnh; MC giữ nhịp, không vội.",
           "Chụp ảnh từng nhóm trao quà."
         ]
       },
       {
-        "so": 11,
+        "so": 12,
         "ten": "Chụp ảnh gia đình",
         "thoiLuongPhut": 2,
         "phuTrach": "MC · Chụp ảnh",
@@ -417,7 +440,7 @@
         ]
       },
       {
-        "so": 12,
+        "so": 13,
         "ten": "Nâng ly chúc mừng và khai tiệc",
         "thoiLuongPhut": 2,
         "phuTrach": "MC",
@@ -460,6 +483,7 @@
     "Kiểm tra vị trí ngồi của bố mẹ hai bên.",
     "Chuẩn bị hoa cưới để chú rể trao cô dâu tại nhà gái.",
     "Bố trí người nhận và giữ quà mừng trên sân khấu nhà trai.",
-    "Chuẩn bị nhẫn cưới, khay nhẫn và người giữ nhẫn."
+    "Chuẩn bị nhẫn cưới, khay nhẫn và người giữ nhẫn.",
+    "Chốt bài hát chào mừng nhà gái, người hát, nhạc nền và micro."
   ]
 }
