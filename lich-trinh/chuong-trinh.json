@@ -3,7 +3,7 @@
     "CHƯƠNG TRÌNH LỄ CƯỚI — trang lich-trinh/ đọc tệp này để hiện hai thẻ “Chương trình nhà gái”, “Chương trình nhà trai” và mục Checklist.",
     "Sửa chữ, thời lượng (thoiLuongPhut = số phút), người phụ trách ngay trong tệp này; không cần sửa mã. Tổng thời lượng hai phần tự cộng từ thoiLuongPhut; ghiChuThoiLuong là lời nhắc đi kèm. Thời lượng chỉ là dự kiến.",
     "loiDan: mỗi phần tử là một đoạn văn; đoạn trong ngoặc như \"(Sau khi trao tay)\" là ghi chú cho người đọc. noiBat: true để làm nổi bật phân cảnh quan trọng.",
-    "Không có giờ bắt đầu cho từng phân cảnh (chưa có thông tin chính xác). Giờ nghi lễ, khai tiệc chung nằm trong lich-trinh.json."
+    "Giờ bắt đầu chương trình nhà trai ở nhaTrai.batDau (đang là 10:40); không ghi giờ cho từng phân cảnh. Giờ đi, giờ về nằm trong lich-trinh.json."
   ],
   "tieuDe": "Chương trình lễ cưới",
   "doiTen": "Nguyễn Văn Hùng & Tuyết Anh",
@@ -461,7 +461,8 @@
     ],
     "tieuNgan": "Lễ cưới tại nhà trai",
     "tenDoc": "Kịch bản MC – Nhà trai",
-    "ghiChuThoiLuong": "dự kiến, linh hoạt theo tình hình thực tế"
+    "ghiChuThoiLuong": "dự kiến, linh hoạt theo tình hình thực tế",
+    "batDau": "10:40"
   },
   "checklist": [
     "Thống nhất kịch bản với MC.",

@@ -87,6 +87,7 @@
   function programText(p, part) {
     var t = str(DATA.tieuDe).toUpperCase() + ' — ' + str(DATA.doiTen) + ' — ' + str(DATA.ngay) + '\n' + str(p.tieuDe) + '\n';
     if (str(p.dieuHanh)) t += 'Điều hành: ' + str(p.dieuHanh) + '\n';
+    if (str(p.batDau)) t += 'Bắt đầu: ' + str(p.batDau) + '\n';
     if (str(p.ghiChu)) t += str(p.ghiChu) + '\n';
     if (str(p.moDau)) t += str(p.moDau) + '\n';
     t += 'Tổng thời lượng: ' + totalText(p) + '\n\n';
@@ -154,6 +155,7 @@
     var html = '<div class="ct-intro"><p class="ct-k">' + esc(DATA.tieuDe) + '</p>' +
       '<h2>' + esc(p.tieuNgan || p.tieuDe) + '</h2>' +
       '<p class="ct-who">Điều hành: <b>' + esc(p.dieuHanh) + '</b></p>' +
+      (str(p.batDau) ? '<p class="ct-dur">Bắt đầu: <b>' + esc(p.batDau) + '</b></p>' : '') +
       '<p class="ct-dur">Thời lượng: <b>' + esc(totalText(p)) + '</b></p>' +
       (str(p.ghiChu) ? '<p class="ct-note">' + esc(p.ghiChu) + '</p>' : '') +
       (str(p.moDau) ? '<p class="ct-note">' + esc(p.moDau) + '</p>' : '') + '</div>';
